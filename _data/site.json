@@ -1,0 +1,59 @@
+{
+  "title": "EvokeMadness",
+  "description": "Portfolio",
+  "url": "https://evokemadness.com/",
+  "lang": "en-US",
+  "show_downloads": true,
+  "show_about": false,
+  "night_glow": true,
+  "google_analytics": "",
+  "profile": {
+    "avatar_path": "assets/images/43455846.jpg",
+    "hero_path": "assets/images/meizhi-lang-FkeX3sPH22g-unsplash.jpg",
+    "name": "Allison Gonzales",
+    "username": "EvokeMadness",
+    "bio": "I'm a maker and independent learner. I make content in several different mediums, because I am always excited to learn new skills and disciplines!",
+    "pronouns": "Don't specify",
+    "company": "None",
+    "location": "Proudly located in Austin, TX!",
+    "email": "antgonzales9643@gmail.com"
+  },
+
+  "links": [
+    {
+      "title": "GitHub",
+      "url": "https://github.com/EvokeMadness",
+      "icon": "fa-brands fa-github"
+    },
+    {
+      "title": "LinkedIn",
+      "url": "https://www.linkedin.com/in/evokemadness",
+      "icon": "fa-brands fa-linkedin-in"
+    },
+    {
+      "title": "Unsplash",
+      "url": "https://unsplash.com/@evokemadness",
+      "icon": "fa-brands fa-unsplash"
+    },
+    {
+      "title": "Internet Archive",
+      "url": "https://archive.org/details/@allie_gonzales489",
+      "icon": "fa-solid fa-building-columns"
+    }
+  ],
+
+  "navigation": [
+    {
+      "title": "Home",
+      "url": "Example page"
+    },
+    {
+      "title": "Projects",
+      "url": "Example page"
+    },
+    {
+      "title": "Blog",
+      "url":"Example page"
+    }
+  ]
+}

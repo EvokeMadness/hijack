@@ -1,0 +1,16 @@
+---
+layout: default
+---
+
+<small>{{ page.date | date: "%-d %B %Y" }}</small>
+<h1>{{ title }}</h1>
+
+{% if author %}
+  <p class="view">by {{ author }}</p>
+{% endif %}
+
+{{ content }}
+
+{% if tags %}
+  <small>tags: <em>{{ tags | join: "</em> - <em>" }}</em></small>
+{% endif %}

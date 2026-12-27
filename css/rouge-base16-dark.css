@@ -1,0 +1,75 @@
+/*
+   syntax highlighting ported from (https://github.com/pages-themes/hacker/blob/master/_sass/jekyll-theme-hacker.scss)
+   original base16 by Chris Kempson (https://github.com/chriskempson/base16)
+*/
+
+pre[class*="language-"],
+code[class*="language-"] {
+  color: #d0d0d0;
+}
+
+.token.comment,
+.token.prolog,
+.token.doctype,
+.token.cdata {
+  color: #888;
+}
+
+.token.punctuation {
+  color: #d0d0d0;
+}
+
+.token.operator,
+.token.entity,
+.token.url {
+  color: #f4bf75;
+}
+
+.token.keyword {
+  color: #aa759f;
+}
+
+.token.boolean,
+.token.builtin {
+  color: #d28445;
+}
+
+.token.string,
+.token.char,
+.token.attr-value,
+.token.number,
+.token.symbol,
+.token.inserted {
+  color: #90a959;
+}
+
+.token.regex {
+  color: #75b5aa;
+}
+
+.token.tag,
+.token.namespace,
+.token.class-name,
+.token.constant,
+.token.atrule {
+  color: #f4bf75;
+}
+
+.token.attr-name,
+.token.function,
+.token.property {
+  color: #6a9fb5;
+}
+
+.token.deleted {
+  color: #ac4142;
+}
+
+.token.important,
+.token.bold {
+  font-weight: bold;
+}
+
+.token.italic {
+  font-style: italic;
+}
